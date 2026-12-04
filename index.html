@@ -3,9 +3,109 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <link rel="stylesheet" href="/Users/sergejsemencov/Documents/курсы/фронт/dz_1/task-01/styles/style.css">
+    <title>ИКИТ</title>
 </head>
 <body>
-    
+    <div>
+        <h1>Экскурсия в ИКИТ СФУ</h1>
+        <a href="#program">Программа</a>
+        <a href="#laboratory">Лаборатория</a>
+        <a href="#recording">Запись</a>
+    </div>
+    <div>
+        <h2>Познакомьтесь с ИКИТ</h2>
+        <p>Экскурсия для школьников и студентов, которые хотят узнать больше об учебе, проектах и лабораториях института.</p>
+        <p><strong>Дата: </strong>18 октября, 15:00</p>
+        <p><strong>Место встречи: </strong>холл ИКИТ СФУ</p>
+    </div>
+    <div>
+        <h2>Что покажем</h2>
+        <ul>
+            <li>Учебные аудитории и компьютерные классы</li>
+            <li>Студенческие проекты</li>
+            <li>Лабораторию разработки</li>
+        </ul>
+    </div>
+    <div id="program">
+        <h2>Программа экскурсии</h2>
+        <ol>
+            <li>Встреча участников</li>
+            <li>Рассказ об ИКИТ и направлениях подготовки</li>
+            <li>Посещение лаборатории</li>
+            <li>Ответы на вопросы</li>
+        </ol>
+    </div>
+    <div id="laboratory">
+        <h2>Институ космических и информационных технологий</h2>
+        <img  width="600px" src="/Users/sergejsemencov/Documents/курсы/фронт/dz_1/task-01/img/Снимок экрана — 2026-12-04 в 15.38.36.png" alt="ИКИТ">
+        <p>Здесь студенты создают учебные проекты, изучают программирование и готовятся к командной работе.</p>
+    </div>
+    <div>
+        <h2>Важно</h2>
+        <p>Студентам нужно взять с собой студенческий билет.</p>
+    </div>
+    <div id="recording">
+        <h2>Запись на экскурсию</h2>
+        <form>
+            <label>
+                ФИО
+                <br>
+                <input type="text" id="FIO" placeholder="Иван Иванов">
+            </label>
+            <br><br>
+            <label>
+                Email
+                <br>
+                <input type="email" id="Email" placeholder="mail@examle.com">
+            </label>
+            <br><br>
+            <label>
+                Курс
+                <br>
+                <select id="Course">
+                    <option>Школьник</option>
+                    <option>Студент 1 курс</option>
+                    <option>Студент 2 курс</option>
+                    <option>Студент 3 курс</option>
+                    <option>Студент 4 курс</option>
+                </select>
+            </label>
+            <br><br>
+            <label>
+                Формат участия
+                <br>
+                <label>
+                    <input type="radio" name="Format">
+                    Очно
+                </label>
+                <label>
+                    <input type="radio" name="Format">
+                    Онлайн
+                </label>
+            </label>
+            <br><br>
+            <label>
+                Вопрос организаторам
+                <br>
+                <textarea id="qeestion" rows="4" cols="30"></textarea>
+            </label>
+            <br><br>
+            <label>
+                <input type="checkbox" id="Data">
+                Согласен на обработку данных для записи на экскурсию
+            </label>
+            <br><br>
+            <label>
+                <button type="submit">Записаться</button>
+                <button type="reset">Очистить форму</button>
+            </label>
+        </form>
+    </div>
+    <div id="if_you_reading_this_text_you_lox">
+        <label>
+            Вопросы: <a href="">tour@examle.com</a>
+        </label>
+    </div>
 </body>
 </html>
